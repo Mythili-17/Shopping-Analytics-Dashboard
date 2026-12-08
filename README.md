@@ -1,4 +1,4 @@
-:::writing{variant="document" id="62841"}
+
 # Customer Shopping Behavior Analysis
 
 ## Project Overview
@@ -49,12 +49,7 @@ This project focuses on analyzing customer shopping behavior using Python, SQL, 
 - MySQL
 - Microsoft Power BI Desktop
 
-## Attribution
-This project is based on and adapted from the original work by [amlanmohanty1](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI).
 
-Please refer to the original repository's MIT License and retain the required copyright and license notices when reusing its materials.
-
----
 
 **Project Domain:** Data Analytics  
 **Technologies:** Python | Pandas | SQL | Power BI
